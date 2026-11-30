@@ -89,6 +89,14 @@ section{padding-top:92px}
 .lines{display:grid;gap:7px}
 .lines u{height:14px;background:#1a1f2e;border-radius:5px}
 
+.s-psi{background:linear-gradient(160deg,#fff9f2,#ffe3dc 60%,#dcefe9);color:#2b2724}
+.s-psi small{font-weight:700;color:#23544c;letter-spacing:.06em;text-transform:uppercase}
+.s-psi b{font:800 1.25rem/1.15 var(--display);max-width:16ch}
+.pill-wa{align-self:flex-start;background:#22a55a;color:#fff;font-weight:600;border-radius:999px;padding:6px 14px}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:auto}
+.chips u{height:34px;border-radius:10px}
+.chips u:nth-child(1){background:#ffe3dc}.chips u:nth-child(2){background:#fff0cc}.chips u:nth-child(3){background:#eee7fa}.chips u:nth-child(4){background:#dceef7}
+
 /* serviços */
 .serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-top:1.5px solid var(--ink)}
 .serv div{padding:24px 22px 28px 0;border-bottom:1px solid var(--line)}
